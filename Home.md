@@ -62,8 +62,8 @@ m  matrix矩阵
        通过得到的测试预测值
       测试特征数据的矩阵
         测试的真实值
-
-
+![GitHub][github]
+[github]:https://cloud.githubusercontent.com/assets/11881750/20398551/cee10bea-ad28-11e6-8ebd-fc93779d2a41.jpg
 当 =   时， = 0 
 
 that is  预测值等于真实值，预测总确率达到100%
@@ -186,4 +186,3 @@ where the random variable is the training set. Alternately, the square root of t
 
 5.4.4 Trading oﬀ Bias and Variance to Minimize Mean Squared Error
 mean squared error (MSE)
-
