@@ -1,15 +1,19 @@
 Welcome to the deep-learing-note-by-Bengio wiki!
 lists of deep learing 
-![少少](https://cloud.githubusercontent.com/assets/11881750/20399036/8157448c-ad2a-11e6-8ca2-ab707a4a637e.jpg)
+> ****[shaoshao]****
+
 Table of Contents
+>[shaoshao]
+>>[shaoshao]
+
 Acknowledgements
 Notation
 1 Introduction
 Part I: Applied Math and Machine Learning Basics
 2 Linear Algebra
 3 Probability and Information Theory
-4 Numerical Computation
-5 Machine Learning Basics
+4 Numerical Computation         <img src="https://avatars2.githubusercontent.com/u/3265208?v=3&s=100" alt="GitHub" title="GitHub,Social Coding" width="50" height="50" />
+5 Machine Learning Basics<img src="https://cloud.githubusercontent.com/assets/11881750/20399078/992c8568-ad2a-11e6-96f0-140c4ffe5bc3.jpg" alt="GitHub" title="GitHub,Social Coding" width="100" height="200"/>
 Part II: Modern Practical Deep Networks
 6 Deep Feedforward Networks
 7 Regularization for Deep Learning
@@ -68,7 +72,7 @@ m  matrix矩阵
 当 =   时， = 0 
 
 that is  预测值等于真实值，预测总确率达到100%
-
+[github上传本地图片](http://xianbai.me/learn-md/article/syntax/images.html)
 so  increases，error increases
 
 5.2 Capacity, Overﬁtting and Underﬁtting
@@ -76,7 +80,21 @@ so  increases，error increases
 To minimize, must minimize
 To minimize ，we can simply solve for where its gradient is 0:
 
+<table>
+  <tr>
+    <td>1</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>4</td>
+  </tr>
+</table>
 
+H1
+=========
+H2
+-----------------
 
 
 (Left) Observe that linear regression learns to set w1 such that the line y = w1x comes as close as possible to passing through all the
