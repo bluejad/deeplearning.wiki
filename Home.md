@@ -1,5 +1,6 @@
 Welcome to the deep-learing-note-by-Bengio wiki!
 lists of deep learing 
+![少少](https://cloud.githubusercontent.com/assets/11881750/20399036/8157448c-ad2a-11e6-8ca2-ab707a4a637e.jpg)
 Table of Contents
 Acknowledgements
 Notation
