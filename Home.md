@@ -32,7 +32,10 @@ Index
 
 ![GitHub][github]
 
-[github]: https://cloud.githubusercontent.com/assets/11881750/20398548/ced7d318-ad28-11e6-8af1-6141677ea23c.jpg     reg4r34
+[github]: https://cloud.githubusercontent.com/assets/11881750/20398548/ced7d318-ad28-11e6-8af1-6141677ea23c.jpg     
+
+![GitHub][github]
+[github]:https://cloud.githubusercontent.com/assets/11881750/20399072/99012634-ad2a-11e6-85fc-89182df3f267.jpg
 
 Chapter 5  Machine Learning Basics
 貌似解决这几种问题
@@ -183,5 +186,4 @@ where the random variable is the training set. Alternately, the square root of t
 
 5.4.4 Trading oﬀ Bias and Variance to Minimize Mean Squared Error
 mean squared error (MSE)
-
 
