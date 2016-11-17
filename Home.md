@@ -1,18 +1,27 @@
-Welcome to the deep-learing-note-by-Bengio wiki!
+**1.** Welcome to the deep-learing-note-by-Bengio wiki!
 lists of deep learing 
 > ****[shaoshao]****
 
-Table of Contents
+`print 'hello github--Markdown'`
+
+***
+
+
+***
+ Table of Contents
+
 >[shaoshao]
 >>[shaoshao]
 
 Acknowledgements
-Notation
-1 Introduction
-Part I: Applied Math and Machine Learning Basics
-2 Linear Algebra
-3 Probability and Information Theory
-4 Numerical Computation         <img src="https://avatars2.githubusercontent.com/u/3265208?v=3&s=100" alt="GitHub" title="GitHub,Social Coding" width="50" height="50" />
+
+
+* Notation
+- 1 Introduction
++ Part I: Applied Math and Machine Learning Basics
+1. 2 Linear Algebra
+2.3 Probability and Information Theory
+3.4 Numerical Computation         <img src="https://avatars2.githubusercontent.com/u/3265208?v=3&s=100" alt="GitHub" title="GitHub,Social Coding" width="50" height="50" />
 5 Machine Learning Basics<img src="https://cloud.githubusercontent.com/assets/11881750/20399078/992c8568-ad2a-11e6-96f0-140c4ffe5bc3.jpg" alt="GitHub" title="GitHub,Social Coding" width="100" height="200"/>
 Part II: Modern Practical Deep Networks
 6 Deep Feedforward Networks
