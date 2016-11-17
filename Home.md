@@ -30,9 +30,9 @@ Bibliography
 Index
 
 
-![GitHub][github]
+32eewfv     ![GitHub][github]
 
-[github]: https://cloud.githubusercontent.com/assets/11881750/20398548/ced7d318-ad28-11e6-8af1-6141677ea23c.jpg
+[github]: https://cloud.githubusercontent.com/assets/11881750/20398548/ced7d318-ad28-11e6-8af1-6141677ea23c.jpg     reg4r34
 
 Chapter 5  Machine Learning Basics
 貌似解决这几种问题
