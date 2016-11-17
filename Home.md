@@ -29,6 +29,11 @@ Part III: Deep Learning Research
 Bibliography
 Index
 
+
+![GitHub][github]
+
+[github]: https://cloud.githubusercontent.com/assets/11881750/20398548/ced7d318-ad28-11e6-8af1-6141677ea23c.jpg
+
 Chapter 5  Machine Learning Basics
 貌似解决这几种问题
 Classification 分类
@@ -178,6 +183,5 @@ where the random variable is the training set. Alternately, the square root of t
 
 5.4.4 Trading oﬀ Bias and Variance to Minimize Mean Squared Error
 mean squared error (MSE)
-
 
 
