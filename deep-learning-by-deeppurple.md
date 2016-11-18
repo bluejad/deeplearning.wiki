@@ -20,6 +20,14 @@ transfer into sum
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442187/a402891e-ae02-11e6-86da-de7c4d74f1a8.png "GitHub,Social Coding")
 
+the empirical distribution p^data by defined the training data
+
+![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442186/a3dc1072-ae02-11e6-953b-4eb8f596d9dc.png "GitHub,Social Coding")
+
+
+
+
+
 > ****[shaoshao]****
 
 `print 'hello github--Markdown'`
