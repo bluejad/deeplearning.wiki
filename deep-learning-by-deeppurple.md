@@ -4,13 +4,13 @@ lists of deep learning
 
 [deep learning by Bengio](http://deeplearning.net)
 
-
+the true data generating distribution pdata
 
 mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
 
 均方误差是经验分布和高斯模型之间的交叉熵
 
-
+**5.5 Maximum likelihood estimation**
 
 
 > ****[shaoshao]****
