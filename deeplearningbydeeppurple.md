@@ -1,5 +1,13 @@
-**1.** Welcome to the deep-learing-note-by-Bengio wiki!
-lists of deep learing 
+Welcome to the deep-learning-note-by-Bengio wiki!
+lists of deep learning 
+
+mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
+
+均方误差是经验分布和高斯模型之间的交叉熵
+
+
+
+
 > ****[shaoshao]****
 
 `print 'hello github--Markdown'`
