@@ -30,10 +30,11 @@ KL散度 KL divergence
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20443572/536d59ce-ae08-11e6-98dc-87276871cdb9.png "GitHub,Social Coding")
 
+This means when we train the model to minimize the KL divergence, we need only minimize
 
+![GitHub](https://cloud.githubusercontent.com/assets/11881750/20444024/5e09dedc-ae0a-11e6-83ea-01c283283ac2.png "GitHub,Social Coding")
 
-
-
+−Ex∼pˆdata [logpmodel(x)]
 
 
 
