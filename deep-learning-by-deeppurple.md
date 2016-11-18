@@ -39,7 +39,9 @@ Any loss consisting of a negative log-likelihood is a cross entropy between the 
 
 任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
 
+the true data generating distribution pdata mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
 
+均方误差是经验分布和高斯模型之间的交叉熵
 
 
 
