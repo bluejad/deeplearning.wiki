@@ -16,6 +16,9 @@ maximum likelihood estimation
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442188/a4049510-ae02-11e6-956c-4b1d49b44e66.png "GitHub,Social Coding")
 
+transfer into sum 
+
+![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442187/a402891e-ae02-11e6-86da-de7c4d74f1a8.png "GitHub,Social Coding")
 
 > ****[shaoshao]****
 
