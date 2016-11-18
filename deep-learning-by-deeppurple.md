@@ -35,8 +35,9 @@ This means when we train the model to minimize the KL divergence, we need only m
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20444024/5e09dedc-ae0a-11e6-83ea-01c283283ac2.png "GitHub,Social Coding")
 
-−Ex∼pˆdata [logpmodel(x)]
+Any loss consisting of a negative log-likelihood is a cross entropy between the empirical distribution deﬁned by the training set and the model
 
+任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
 
 
 
