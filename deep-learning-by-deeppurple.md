@@ -43,7 +43,9 @@ the true data generating distribution pdata mean squared error is the cross-entr
 
 均方误差是经验分布和高斯模型之间的交叉熵
 
+the true data generating distribution pdata
 
+真实数据生成分布pdata
 
 > ****[shaoshao]****
 
