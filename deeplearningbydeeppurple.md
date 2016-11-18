@@ -1,5 +1,10 @@
 Welcome to the deep-learning-note-by-Bengio wiki!
+
 lists of deep learning 
+
+deep learning by Bengio
+
+[deep learning by Bengio ](deeplearning.net/)
 
 mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
 
