@@ -27,7 +27,7 @@ mean squared error is the cross-entropy between the empirical distribution and a
 
 * 解释最大似然估计的一种方法是将其视为最小化由训练集定义的经验分布pdata和模型分布之间的不相似性，两者之间的不相似度由KL散度测量 
 
-KL散度 KL divergence
+  KL散度 KL divergence
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20443572/536d59ce-ae08-11e6-98dc-87276871cdb9.png "GitHub,Social Coding")
 
@@ -39,13 +39,30 @@ KL散度 KL divergence
 
 任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
 
-the true data generating distribution pdata mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
+* the true data generating distribution pdata mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
 
-均方误差是经验分布和高斯模型之间的交叉熵
+  均方误差是经验分布和高斯模型之间的交叉熵
 
-the true data generating distribution pdata
+* the true data generating distribution pdata
 
-真实数据生成分布pdata
+  真实数据生成分布pdata
+
+* the conditional maximum likelihood estimator 
+
+![GitHub](https://cloud.githubusercontent.com/assets/11881750/20454389/ce505e58-ae7a-11e6-8c98-e6a4581bec24.png "GitHub,Social Coding")
+
+  this is
+
+* the conditional maximum likelihood estimator
+
+![GitHub](https://cloud.githubusercontent.com/assets/11881750/20454396/e7efcdbc-ae7a-11e6-8766-27f21f7a1a3b.png "GitHub,Social Coding")
+
+
+
+
+
+
+
 
 > ****[shaoshao]****
 
