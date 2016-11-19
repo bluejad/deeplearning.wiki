@@ -57,7 +57,14 @@ mean squared error is the cross-entropy between the empirical distribution and a
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20454396/e7efcdbc-ae7a-11e6-8766-27f21f7a1a3b.png "GitHub,Social Coding")
 
+* the conditional distribution p(y|x)
 
+![GitHub]("GitHub,Social,Coding")
+
+  p^(x;w) the prediction of the mean of the Gaussian 高斯的均值预测
+
+* the conditional log-likelihood 
+![GitHub]("GitHub,Social,Coding")
 
 
 
