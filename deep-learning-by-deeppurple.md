@@ -37,7 +37,7 @@ mean squared error is the cross-entropy between the empirical distribution and a
 
 * Any loss consisting of a negative log-likelihood is a cross entropy between the empirical distribution deﬁned by the training set and the model
 
-任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
+  任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
 
 * the true data generating distribution pdata mean squared error is the cross-entropy between the empirical distribution and a Gaussian model
 
@@ -56,6 +56,11 @@ mean squared error is the cross-entropy between the empirical distribution and a
 * the conditional maximum likelihood estimator
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20454396/e7efcdbc-ae7a-11e6-8766-27f21f7a1a3b.png "GitHub,Social Coding")
+
+
+
+
+
 
 
 
