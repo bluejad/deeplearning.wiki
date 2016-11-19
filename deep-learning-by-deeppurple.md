@@ -12,7 +12,7 @@ mean squared error is the cross-entropy between the empirical distribution and a
 
 **5.5 Maximum likelihood estimation**
 
-maximum likelihood estimation
+* maximum likelihood estimation
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442188/a4049510-ae02-11e6-956c-4b1d49b44e66.png "GitHub,Social Coding")
 
