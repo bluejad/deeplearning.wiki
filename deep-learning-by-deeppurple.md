@@ -16,26 +16,26 @@ mean squared error is the cross-entropy between the empirical distribution and a
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442188/a4049510-ae02-11e6-956c-4b1d49b44e66.png "GitHub,Social Coding")
 
-transfer into sum 
+* transfer into sum 
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442187/a402891e-ae02-11e6-86da-de7c4d74f1a8.png "GitHub,Social Coding")
 
 
-the empirical distribution p^data by defined the training data
+* the empirical distribution p^data by defined the training data
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20442186/a3dc1072-ae02-11e6-953b-4eb8f596d9dc.png "GitHub,Social Coding")
 
-解释最大似然估计的一种方法是将其视为最小化由训练集定义的经验分布pdata和模型分布之间的不相似性，两者之间的不相似度由KL散度测量 
+* 解释最大似然估计的一种方法是将其视为最小化由训练集定义的经验分布pdata和模型分布之间的不相似性，两者之间的不相似度由KL散度测量 
 
 KL散度 KL divergence
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20443572/536d59ce-ae08-11e6-98dc-87276871cdb9.png "GitHub,Social Coding")
 
-This means when we train the model to minimize the KL divergence, we need only minimize
+* This means when we train the model to minimize the KL divergence, we need only minimize
 
 ![GitHub](https://cloud.githubusercontent.com/assets/11881750/20444024/5e09dedc-ae0a-11e6-83ea-01c283283ac2.png "GitHub,Social Coding")
 
-Any loss consisting of a negative log-likelihood is a cross entropy between the empirical distribution deﬁned by the training set and the model
+* Any loss consisting of a negative log-likelihood is a cross entropy between the empirical distribution deﬁned by the training set and the model
 
 任何由负对数似然组成的损失是由训练集和模型定义的经验分布之间的交叉熵
 
